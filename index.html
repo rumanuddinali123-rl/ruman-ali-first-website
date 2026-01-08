@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextPulse - Full Professional News Portal</title>
+    <style>
+        /* ছবির মতো হুবহু ডিজাইন ও কালার */
+        :root { --blue: #001246; --red: #cc0000; --bg: #ffffff; --gray: #f4f4f4; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: var(--bg); color: #111; }
+        
+        /* হেডার ও নেভিগেশন */
+        header { background: var(--blue); color: white; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; }
+        .red-bar { background: var(--red); color: white; padding: 8px 8%; font-size: 11px; display: flex; gap: 20px; overflow: hidden; }
+        
+        .container { max-width: 1200px; margin: 20px auto; padding: 0 15px; }
+
+        /* ১. প্রথম ভাগ: ৩ কলাম (৭টি ছবি) */
+        .top-section { display: grid; grid-template-columns: 280px 1fr 280px; gap: 20px; }
+        .list-item { display: flex; gap: 10px; margin-bottom: 15px; font-size: 13px; font-weight: bold; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .list-item img { width: 80px; height: 60px; object-fit: cover; border-radius: 2px; }
+        .main-hero img { width: 100%; height: 450px; object-fit: cover; }
+        .main-hero h1 { font-size: 32px; margin: 15px 0; line-height: 1.1; }
+
+        /* ২. দ্বিতীয় ভাগ: ৪টি কার্ড (৪টি ছবি) */
+        .mid-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin: 30px 0; }
+        .mid-card { background: var(--gray); padding: 5px; text-align: left; }
+        .mid-card img { width: 100%; height: 120px; object-fit: cover; }
+        .mid-card p { font-size: 12px; font-weight: bold; padding: 5px; }
+
+        /* বিজ্ঞাপন ব্যানার (১টি ছবি) */
+        .ad-banner { background: #004d4d; color: white; text-align: center; padding: 40px; margin: 20px 0; font-size: 24px; }
+
+        /* ৩. তৃতীয় ভাগ: ১২টি ছবি (Featured & Editor's Choice) */
+        .bottom-section { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .featured-main img { width: 100%; height: 320px; object-fit: cover; }
+        .small-news-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+        .editor-list { display: flex; flex-direction: column; gap: 15px; }
+        .editor-item { display: flex; gap: 15px; padding: 10px; border: 1px solid #eee; }
+        .editor-item img { width: 140px; height: 100px; object-fit: cover; }
+
+        @media (max-width: 768px) { .top-section, .mid-grid, .bottom-section { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="font-size: 26px; font-weight: 900;">NEXTPULSE</div>
+        <div style="font-size: 12px; font-weight: bold;">HOME | WORLD | POLITICS | TECH | PAGES</div>
+        <button style="background:transparent; border:1px solid white; color:white; padding:8px 15px; cursor:pointer;">Contact us</button>
+    </header>
+    
+    <div class="red-bar">
+        <span><b>HOT NEWS</b></span>
+        <span>Global climate summit begins in Tokyo...</span>
+        <span>|</span>
+        <span>Future of AI: What experts say...</span>
+    </div>
+
+    <div class="container">
+        <div class="top-section">
+            <div class="side-col">
+                <h3>Latest news</h3>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=1"><p>সংবাদ ১: নতুন প্রযুক্তির বিপ্লব</p></div>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=2"><p>সংবাদ ২: পরিবেশ রক্ষা আন্দোলন</p></div>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=3"><p>সংবাদ ৩: বিশ্ব অর্থনীতির হালচাল</p></div>
+            </div>
+            <div class="main-hero">
+                <img src="https://picsum.photos/800/600?random=4"> <p style="color:var(--red); font-weight:bold; margin-top:10px;">WORLD</p>
+                <h1>Shaping the future: How global political dynamics are rapidly changing worldwide</h1>
+                <p style="color:#666; font-size:13px;">By Stephen Maser | Jan 8, 2026</p>
+            </div>
+            <div class="side-col">
+                <h3>Trending</h3>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=5"><p>ট্রেন্ডিং ১</p></div>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=6"><p>ট্রেন্ডিং ২</p></div>
+                <div class="list-item"><img src="https://picsum.photos/100/100?random=7"><p>ট্রেন্ডিং ৩</p></div>
+            </div>
+        </div>
+
+        <div class="mid-grid">
+            <div class="mid-card"><img src="https://picsum.photos/200/150?random=8"><p>সংবাদ ৮: শহর উন্নয়ন</p></div>
+            <div class="mid-card"><img src="https://picsum.photos/200/150?random=9"><p>সংবাদ ৯: নতুন বিনিয়োগ</p></div>
+            <div class="mid-card"><img src="https://picsum.photos/200/150?random=10"><p>সংবাদ ১০: ডিজিটাল শিক্ষা</p></div>
+            <div class="mid-card"><img src="https://picsum.photos/200/150?random=11"><p>সংবাদ ১১: পর্যটন কেন্দ্র</p></div>
+        </div>
+
+        <div class="ad-banner">
+            Travel To Romantic Destinations Worldwide! - 50% OFF
+        </div>
+
+        <div class="bottom-section">
+            <div class="featured">
+                <h3>Featured news</h3>
+                <div class="featured-main">
+                    <img src="https://picsum.photos/600/400?random=13">
+                    <h2>Restoration project begins on ancient pyramid</h2>
+                </div>
+                <div class="small-news-grid">
+                    <div class="list-item"><img src="https://picsum.photos/100/100?random=14"><p>সংবাদ ১৪</p></div>
+                    <div class="list-item"><img src="https://picsum.photos/100/100?random=15"><p>সংবাদ ১৫</p></div>
+                    <div class="list-item"><img src="https://picsum.photos/100/100?random=16"><p>সংবাদ ১৬</p></div>
+                    <div class="list-item"><img src="https://picsum.photos/100/100?random=17"><p>সংবাদ ১৭</p></div>
+                </div>
+            </div>
+            <div class="editor-choice">
+                <h3>Editor's choice</h3>
+                <div class="editor-list">
+                    <div class="editor-item"><img src="https://picsum.photos/150/100?random=18"><div><b>নিউজ ১৮</b><p>সবুজ শক্তির ব্যবহার...</p></div></div>
+                    <div class="editor-item"><img src="https://picsum.photos/150/100?random=19"><div><b>নিউজ ১৯</b><p>ভবিষ্যতের মহাকাশ যান...</p></div></div>
+                    <div class="editor-item"><img src="https://picsum.photos/150/100?random=20"><div><b>নিউজ ২০</b><p>নতুন ওষুধি আবিষ্কার...</p></div></div>
+                    <div class="editor-item"><img src="https://picsum.photos/150/100?random=21"><div><b>নিউজ ২১</b><p>সেরা ১০ স্মার্টফোন...</p></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
